@@ -42,7 +42,9 @@ def escribir_version(nueva):
 def build_main(version, icon_path, usar_consola):
 
     cmd = [
-        "pyinstaller",
+        sys.executable,
+        "-m",
+        "PyInstaller",
         "--onefile",
         "--name=NanoDownloader",
         str(MAIN_SCRIPT),
